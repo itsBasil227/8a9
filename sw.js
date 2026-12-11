@@ -3,7 +3,7 @@
  * 2. Cross-origin isolation: adds COOP/COEP headers to same-origin responses so
  *    multi-threaded ffmpeg works even on static hosts that can't set headers.
  */
-const CACHE = "qass-v7";
+const CACHE = "qass-v8";
 
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => {
